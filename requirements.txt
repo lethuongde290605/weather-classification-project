@@ -1,0 +1,9 @@
+# Core libs (PyTorch is preinstalled on Colab; install manually if needed)
+# torch
+# torchvision
+tqdm
+scikit-learn
+matplotlib
+pandas
+Pillow
+pyyaml
